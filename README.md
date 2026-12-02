@@ -3,6 +3,12 @@ Here is my github profile. I almost don't use github, cause working with private
 I'm gonna use this page as an informative resource for myself to save helpful links & gists.
 For know me better, here is my [LinkedIn](https://www.linkedin.com/in/ivanafanasyeu/)
 
+## Skills
+| Skill | Link |
+| --- | --- |
+| Modern web (for agents to write Frontend based on the last web standarts) | https://github.com/GoogleChrome/modern-web-guidance |
+| Nestjs official skills | https://github.com/nestjs/agent-skills |
+
 ## Tutorials
 | Tutorials | Description | Link |
 | --- | --- | --- |
